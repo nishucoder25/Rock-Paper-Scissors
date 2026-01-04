@@ -1,0 +1,81 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+    font-family: monospace;
+}
+body{
+    background-color: rgb(119, 160, 169);
+}
+h1{
+    background-color: #081b31;
+    color: white;
+    height: 5.5rem;
+    line-height: 5rem;
+}
+.choice{
+    height: 200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 70px;
+}
+.choices{
+    margin: 40px;
+}
+img{
+    height: 170px;
+    width: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+img:hover{
+    border: 4px solid black;
+}
+.scoreboard{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+.score{
+    margin: 30px;
+    font-weight: 900;
+}
+.msgcontainer{
+    height: 60px;
+    background-color: black;
+    color: white;
+    font-size: 1.5rem;
+    line-height: 60px;
+    border-radius: 15px;
+    width: 300px;
+    justify-self: center;
+}
+
+#compChoice {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #081b31;
+    border: 2px;
+    background-color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    
+}
+
+.draw{
+    background-color: #000000;
+    border-radius: 15px;
+}
+.win{
+    background-color: green;
+    border-radius: 15px;
+}
+.lose{
+    background-color: red;
+    border-radius: 15px;
+}
